@@ -11,3 +11,5 @@ Includes:
 -> NER is an efficient way to filter articles according to portfolio/entity, will add in the visualization stage.
 
 -> Web development using JADE, Icanhazjs, Mustache coupled together, to show visualization of news articles clustered into topics as well as portfolios.
+
+-> Named Entity Recognition of the CONLL dataset using bidirectional Gated Recurrent Units/ plain RNNs
